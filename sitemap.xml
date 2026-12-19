@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://talentoacademia.github.io/</loc>
-  </url>
+  <url><loc>https://talentoacademia.github.io/</loc></url>
+  <url><loc>https://talentoacademia.github.io/ballet-araraquara/</loc></url>
+  <url><loc>https://talentoacademia.github.io/ballet-infantil-araraquara/</loc></url>
+  <url><loc>https://talentoacademia.github.io/jazz-araraquara/</loc></url>
+  <url><loc>https://talentoacademia.github.io/sapateado-araraquara/</loc></url>
+  <url><loc>https://talentoacademia.github.io/danca-contemporanea-araraquara/</loc></url>
 </urlset>
